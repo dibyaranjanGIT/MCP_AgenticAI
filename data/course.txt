@@ -1,0 +1,4 @@
+Kafka is a distributed streaming platform.
+Kafka partitioning allows data to be distributed across multiple brokers.
+Each partition maintains order within itself.
+Consumers read from partitions independently.
